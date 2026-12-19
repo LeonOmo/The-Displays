@@ -2,7 +2,7 @@
 
 ## What is this project?
 
-The Displays is a compact, multidisplay built around a perfboard to control two different screens using a single Raspberry Pi Pico. 
+The Displays is a compact, multidisplay built around a perfboard to control two different screens using a Raspberry Pi Pico. 
 
 ## What does it do?
 
@@ -38,7 +38,7 @@ This project's main purpose is to showcase small pictures.
 | Display 1 | 0.96" OLED Display |
 | Display 2 | 1.8" ST7735 Color Display |
 | Board | Perfboard |
-| Wiring | Hookup wires for connections not bridged by solder |
+| Wiring | Wires for connections not bridged by solder |
 
 ## Tools
 
@@ -71,8 +71,9 @@ Schematic
 
 PCB
 
-<img width="283" height="354" alt="Screenshot 2026-10-27 182810" src="https://github.com/user-attachments/assets/15ce21a4-8c5a-4050-af66-9f6186e934cb" />
+<img width="538" height="614" alt="image" src="https://github.com/user-attachments/assets/3108a958-342f-411a-83dd-db760f2db4b2" />
 
+<img width="695" height="810" alt="image" src="https://github.com/user-attachments/assets/b04f0c89-3f3c-4068-9b4e-af593419bca8" />
 
 ## Extra
 
